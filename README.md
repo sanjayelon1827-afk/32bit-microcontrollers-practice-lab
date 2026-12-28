@@ -1,5 +1,5 @@
 # 32-Bit Microcontrollers Practice Lab
-My daily Embedded C and 32-bit microcontroller practice projects and experiments.
+My daily Embedded C and 32-bit microcontroller practice projects and experiments
 ## Labs Index
 | # | Lab | Microcontroller | Components / Concepts |
 | :--- | :--- | :--- | :--- |
